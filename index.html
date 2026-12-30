@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#25425D">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="YourWall Privacy Policy explains how the YourWall Android app handles photos, videos, folders, location, diagnostics and optional Google Play tips.">
+  <title>Privacy Policy — YourWall</title>
+  <style>
+    :root {
+      --navy: #25425D;
+      --ochre: #AD6F1D;
+      --teal: #3E6A66;
+      --sage: #B3BDAC;
+      --ivory: #ECDEC7;
+      --paper: #FBF8F1;
+      --ink: #243443;
+      --muted: #64717A;
+      --line: #E7E0D4;
+      --white: #FFFFFF;
+      --shadow: 0 18px 54px rgba(37,66,93,.09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(179,189,172,.27), transparent 28rem),
+        linear-gradient(180deg, #F6F0E5 0, var(--paper) 27rem, #F8F6F0 100%);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--navy); }
+    .wrap { width: min(1080px, calc(100% - 36px)); margin: 0 auto; }
+    .topbar { padding: 26px 0 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--navy); text-decoration: none; }
+    .brand-mark {
+      display: grid; place-items: center; width: 42px; height: 42px;
+      border-radius: 14px; color: var(--paper); background: var(--navy);
+      box-shadow: 0 7px 18px rgba(37,66,93,.16); font-weight: 800; letter-spacing: -.06em;
+    }
+    .brand-name { font-weight: 750; font-size: 1.08rem; letter-spacing: -.025em; }
+    .brand-note { color: var(--muted); display: block; font-size: .76rem; font-weight: 500; letter-spacing: .02em; }
+    .hero {
+      display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px;
+      padding: 58px 0 38px;
+    }
+    .eyebrow {
+      color: var(--ochre); text-transform: uppercase; letter-spacing: .16em;
+      font-size: .72rem; font-weight: 800; margin: 0 0 10px;
+    }
+    h1 { color: var(--navy); font-size: clamp(2.3rem, 5.3vw, 4.2rem); line-height: 1.04; letter-spacing: -.065em; margin: 0; }
+    .hero-copy { max-width: 650px; color: #536371; font-size: 1.05rem; margin: 20px 0 0; }
+    .updated {
+      white-space: nowrap; border: 1px solid rgba(37,66,93,.12); border-radius: 999px;
+      padding: 9px 14px; color: var(--navy); background: rgba(255,255,255,.58);
+      font-size: .82rem; font-weight: 650;
+    }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 0 24px; }
+    .scope { color: var(--muted); font-size: .86rem; }
+    .language { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); }
+    .language button {
+      border: 0; border-radius: 999px; padding: 8px 13px; background: transparent;
+      color: var(--muted); font: inherit; font-size: .82rem; font-weight: 750; cursor: pointer;
+    }
+    .language button[aria-pressed="true"] { color: white; background: var(--navy); }
+    .layout { display: grid; grid-template-columns: 235px minmax(0,1fr); align-items: start; gap: 24px; padding-bottom: 64px; }
+    .toc {
+      position: sticky; top: 18px; padding: 20px 16px; border: 1px solid var(--line);
+      border-radius: 18px; background: rgba(255,255,255,.72);
+    }
+    .toc-title { color: var(--navy); font-size: .72rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; padding: 0 10px 10px; }
+    .toc a { display: block; padding: 7px 10px; color: #586875; border-radius: 9px; text-decoration: none; font-size: .84rem; }
+    .toc a:hover { color: var(--navy); background: #F2EEE5; }
+    .content {
+      min-width: 0; padding: clamp(22px, 4vw, 46px); border: 1px solid rgba(37,66,93,.09);
+      border-radius: 24px; background: rgba(255,255,255,.9); box-shadow: var(--shadow);
+    }
+    .summary {
+      padding: 20px 22px; margin: 0 0 34px; border-radius: 16px;
+      background: #F0F3EF; border: 1px solid #DCE5DA;
+    }
+    .summary strong { color: var(--navy); display: block; margin-bottom: 7px; }
+    .summary p { margin: 0; color: #475A5B; font-size: .94rem; }
+    section { scroll-margin-top: 20px; padding: 0 0 27px; margin: 0 0 27px; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+    h2 { color: var(--navy); font-size: 1.34rem; letter-spacing: -.025em; line-height: 1.25; margin: 0 0 12px; }
+    h3 { color: var(--teal); font-size: 1rem; margin: 20px 0 7px; }
+    p { margin: 9px 0; }
+    ul { margin: 10px 0 0; padding-left: 22px; }
+    li { margin: 6px 0; padding-left: 3px; }
+    .small { color: var(--muted); font-size: .9rem; }
+    .note {
+      margin: 14px 0; padding: 13px 16px; border-left: 3px solid var(--ochre);
+      background: #FBF5E9; color: #62513B; border-radius: 0 10px 10px 0; font-size: .91rem;
+    }
+    .provider {
+      padding: 15px 17px; margin: 12px 0; border: 1px solid var(--line);
+      border-radius: 13px; background: #FFFEFC;
+    }
+    .provider strong { color: var(--navy); }
+    .footer { padding: 22px 0 42px; color: var(--muted); font-size: .83rem; text-align: center; }
+    .footer a { color: var(--teal); }
+    [hidden] { display: none !important; }
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; }
+      .toc { position: static; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2px; }
+      .toc-title { grid-column: 1/-1; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 22px, 1080px); }
+      .hero { grid-template-columns: 1fr; padding: 38px 0 25px; gap: 16px; }
+      .updated { justify-self: start; }
+      .toolbar { align-items: flex-start; flex-direction: column-reverse; }
+      .content { padding: 22px 18px; border-radius: 18px; }
+      .toc { padding: 14px 10px; }
+      .toc a { font-size: .8rem; }
+    }
+    @media print {
+      body { background: white; }
+      .language, .toc { display: none !important; }
+      .layout { display: block; }
+      .content { box-shadow: none; border: 0; padding: 0; }
+      .hero { padding-top: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="./" aria-label="YourWall">
+      <span class="brand-mark">YW</span>
+      <span><span class="brand-name">YourWall</span><span class="brand-note">A personal wallpaper library</span></span>
+    </a>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Your privacy matters</p>
+        <h1>Privacy Policy</h1>
+        <p class="hero-copy">A clear explanation of how the YourWall Android app accesses, stores and uses information when you organise photos and videos, automate wallpapers or use optional location features.</p>
+      </div>
+      <div class="updated">Last updated · 30 December 2026</div>
+    </div>
+
+    <div class="toolbar">
+      <div class="scope">Applies to the YourWall Android app · Package: <strong>app.yourwall</strong></div>
+      <div class="language" role="group" aria-label="Choose language">
+        <button type="button" data-language="en" aria-pressed="true">English</button>
+        <button type="button" data-language="vi" aria-pressed="false">Tiếng Việt</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <nav class="toc" aria-label="Contents">
+        <div class="toc-title">On this page</div>
+        <a href="#overview">At a glance</a>
+        <a href="#information">Information handled</a>
+        <a href="#location">Location</a>
+        <a href="#sharing">Sharing & third parties</a>
+        <a href="#retention">Storage & deletion</a>
+        <a href="#security">Security</a>
+        <a href="#children">Children</a>
+        <a href="#changes">Policy changes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <article class="content" id="policy-en" lang="en">
+        <div class="summary" id="overview">
+          <strong>At a glance</strong>
+          <p>YourWall is designed to work on your device. It has no user accounts, developer-operated cloud service, advertising or analytics. Photos, videos, albums, schedules, settings and saved place pins are kept locally. The optional map, location and one-time tip features use the third-party services described below.</p>
+        </div>
+
+        <section id="information">
+          <h2>1. Information YourWall handles</h2>
+          <p>YourWall does not ask you to create an account. It does not maintain a profile about you. Depending on the features you choose, the app accesses or stores the following information on your device:</p>
+
+          <h3>Photos and videos you select</h3>
+          <ul>
+            <li>When you import a photo or video using Android's system Photo Picker, YourWall copies the selected file into the app's private storage so it remains available for wallpapers.</li>
+            <li>The app reads technical media details needed for its features, such as file type, image/video dimensions, video duration and image orientation. It calculates a SHA-256 checksum to identify duplicate files.</li>
+            <li>YourWall uses the files and these details to display your library, organise albums and render wallpapers. It does not upload your media to a YourWall server.</li>
+            <li>Your original photo or video is not modified or deleted by importing it into YourWall.</li>
+          </ul>
+
+          <h3>Folders you link</h3>
+          <p>If you link a folder using Android's Storage Access Framework, YourWall stores the folder reference and display path and obtains a persistent read-only permission from Android. It scans file names and image/video types when needed to show the folder's contents. Linked files are read in place: YourWall does not copy, edit or delete them. Unlinking a folder removes the saved reference and releases the read permission.</p>
+
+          <h3>App library and preferences</h3>
+          <p>YourWall stores information needed to operate the app, including album names and membership, folder references, schedules, playback/rotation position, selected wallpaper, crop and framing preferences, display settings, and whether automatic or location-based switching is enabled. These records are stored locally using the app's Room database and Android DataStore preferences.</p>
+
+          <h3>Diagnostics and device sensors</h3>
+          <p>The Diagnostics screen can show a short, in-memory list of recent wallpaper-engine event names and timings. The app also writes diagnostic messages to Android's system log (Logcat). These diagnostics are not automatically sent to the developer. If you choose to copy and share them, review the text before sending it. Motion-sensor readings may be used locally while the live wallpaper's parallax effect is active; they are not used to build a profile or sent to a YourWall server.</p>
+        </section>
+
+        <section id="location">
+          <h2>2. Location information</h2>
+          <p>Location is an optional feature. It is used only when you choose to save places for an album or folder and enable “Change album/folder by location”. The feature can require approximate or precise location permission and, on supported Android versions, “Allow all the time” background location permission.</p>
+          <ul>
+            <li><strong>Saved place pins:</strong> the latitude and longitude you choose on the map are stored locally so Android can watch those zones.</li>
+            <li><strong>Current device location:</strong> while location switching is enabled and there is at least one active saved place, YourWall requests the device's current or last known location to determine whether the device has entered or left a saved zone. Checks can run in the background and after device unlock.</li>
+            <li><strong>Purpose:</strong> the result is used to switch to the relevant album/folder or apply your chosen exit behaviour. YourWall does not create a location timeline or use this feature for advertising.</li>
+          </ul>
+          <p>YourWall processes the location result in the app and does not send it to a developer-operated YourWall server. However, the app uses Google's Fused Location Provider and Geofencing APIs. Saved geofence coordinates and radius, and location requests needed by those APIs, are handled by Google Play services under Google's own privacy terms. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+          <p>You can turn off location switching in YourWall Settings, remove individual saved places, or revoke location permission in Android Settings. Removing a saved place stops YourWall from monitoring that zone.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>3. Sharing and third-party services</h2>
+          <p>YourWall does not sell personal information. It does not share your library or app data with advertisers, advertising networks, data brokers or analytics providers. The app has no developer-operated backend. The following third-party services are used only when you use the related feature:</p>
+
+          <div class="provider">
+            <strong>OpenFreeMap — map styles and tiles</strong>
+            <p>When you open the location picker, the MapLibre map component requests map styles and map tiles from <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>. Normal map requests expose technical request information to the map service, such as your IP address, request URL and headers. The requested tile URLs can indicate the map area being displayed. OpenFreeMap publishes its own <a href="https://openfreemap.org/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>, which describes its logging and retention practices. YourWall does not send your photo/video library to OpenFreeMap.</p>
+          </div>
+
+          <div class="provider">
+            <strong>Google Play services — location and geofencing</strong>
+            <p>YourWall uses Google's location APIs to obtain a location fix and register saved geographic zones when you enable location switching. Google Play services processes the requests and location-related information needed to provide those APIs. Google's handling is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
+          </div>
+
+          <div class="provider">
+            <strong>Google Play Billing — optional one-time tips</strong>
+            <p>YourWall is free and contains no ads. You may optionally send a one-time tip through Google Play. Tips are consumable purchases, are not subscriptions and do not unlock app features. Google Play handles the purchase flow and payment processing. YourWall does not collect or store your card or bank details and does not send purchase information to a YourWall server. Google's handling of payment and account information is described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
+          </div>
+
+          <div class="provider">
+            <strong>Android system components</strong>
+            <p>The Android Photo Picker and Storage Access Framework provide the files or folder access that you explicitly select. Android controls those system interfaces and permissions. YourWall only accesses the selected media or linked folder within the permission granted to it.</p>
+          </div>
+
+          <p>Other than these feature-specific services, the current app does not include advertising, analytics, third-party tracking or a YourWall account/cloud-sync service.</p>
+        </section>
+
+        <section id="retention">
+          <h2>4. Storage, retention and deletion</h2>
+          <p>YourWall stores its app data in the app's private area on your device. It does not operate a server that stores a second copy of your photos, videos, albums, preferences or saved locations.</p>
+          <ul>
+            <li><strong>Imported media:</strong> the private copy remains available while it is part of your library. Delete an item from the YourWall library to remove the app's copy. Unused private copies are also cleaned up when no album refers to them. Your original files are not deleted.</li>
+            <li><strong>Albums and schedules:</strong> delete or edit them inside the app. When an album is deleted, media that is still in the library may remain available; unreferenced private copies are cleaned up.</li>
+            <li><strong>Linked folders:</strong> use Unlink to remove the saved folder reference and release YourWall's read permission. Files in the original folder are not changed or deleted.</li>
+            <li><strong>Saved places:</strong> remove the place from its album/folder or turn off location switching. You can also revoke location permission through Android Settings.</li>
+            <li><strong>All local app data:</strong> clearing YourWall's storage or uninstalling the app removes its app-private database, preferences and imported media copies, subject to Android's normal uninstall behaviour.</li>
+          </ul>
+          <p>YourWall does not create user accounts, so there is no YourWall account or cloud profile to delete. The current app manifest disables Android Auto Backup for the app. Third-party providers retain service or transaction records under their own policies; use the links above for their retention and deletion terms.</p>
+        </section>
+
+        <section id="security">
+          <h2>5. Security</h2>
+          <p>YourWall keeps its library files, database and preferences in Android app-private storage and uses Android's permission system for access to selected media, folders and location. The app does not transmit your media library to a developer server. Protect your device with Android's available screen-lock and security features. No method of storage or transmission is completely risk-free, particularly on rooted, compromised or shared devices.</p>
+        </section>
+
+        <section id="children">
+          <h2>6. Children's privacy</h2>
+          <p>YourWall does not provide child accounts and does not knowingly collect children's personal information through a developer-operated service. The app has no account-registration or social-network feature. If you have a concern about information handled by a third-party service, please contact that provider directly using its privacy policy.</p>
+        </section>
+
+        <section id="changes">
+          <h2>7. Changes to this policy</h2>
+          <p>This policy may be updated when YourWall's features, permissions, software libraries or data practices change. The “Last updated” date at the top of this page indicates the latest revision. Material changes will be reflected on this page before or when the relevant app update is released.</p>
+        </section>
+
+        <section id="contact">
+          <h2>8. Contact</h2>
+          <p><strong>App:</strong> YourWall (Android package <code>app.yourwall</code>)<br>
+          <strong>Developer:</strong> latuyenliet</p>
+          <p>For privacy questions or requests, use the developer contact email shown on YourWall's Google Play store listing. You can also open a request in the <a href="https://github.com/latuyenliet/yourwall-privacy/issues" target="_blank" rel="noopener noreferrer">YourWall Privacy repository</a>. Please do not post passwords, payment details, location history or other sensitive personal information in a public issue.</p>
+          <p class="small">Because YourWall stores app content locally and does not create user accounts, most app data can be removed directly using the controls described in “Storage, retention and deletion”.</p>
+        </section>
+      </article>
+
+      <article class="content" id="policy-vi" lang="vi" hidden>
+        <div class="summary" id="overview-vi">
+          <strong>Tóm tắt</strong>
+          <p>YourWall được thiết kế để hoạt động trên thiết bị của bạn. Ứng dụng không có tài khoản người dùng, máy chủ đám mây do nhà phát triển vận hành, quảng cáo hoặc phân tích hành vi. Ảnh, video, album, lịch, cài đặt và vị trí đã lưu được giữ trên thiết bị. Các tính năng bản đồ, vị trí và ủng hộ tùy chọn sử dụng dịch vụ bên thứ ba được mô tả bên dưới.</p>
+        </div>
+
+        <section id="information-vi">
+          <h2>1. Thông tin YourWall xử lý</h2>
+          <p>YourWall không yêu cầu bạn tạo tài khoản và không lập hồ sơ cá nhân về bạn. Tùy tính năng bạn sử dụng, ứng dụng có thể truy cập hoặc lưu các thông tin sau trên thiết bị:</p>
+          <h3>Ảnh và video do bạn chọn</h3>
+          <ul>
+            <li>Khi bạn nhập ảnh hoặc video bằng Photo Picker của Android, YourWall sao chép tệp đã chọn vào vùng lưu trữ riêng của ứng dụng để tiếp tục sử dụng làm hình nền.</li>
+            <li>Ứng dụng đọc các thông tin kỹ thuật cần thiết như loại tệp, kích thước ảnh/video, thời lượng video và hướng ảnh. Ứng dụng tính mã kiểm tra SHA-256 để nhận diện tệp trùng lặp.</li>
+            <li>YourWall dùng tệp và thông tin kỹ thuật này để hiển thị thư viện, sắp xếp album và tạo hình nền. Ứng dụng không tải ảnh/video lên máy chủ của YourWall.</li>
+            <li>Việc nhập vào YourWall không sửa đổi hoặc xóa tệp gốc của bạn.</li>
+          </ul>
+          <h3>Thư mục bạn liên kết</h3>
+          <p>Nếu bạn liên kết thư mục bằng Storage Access Framework của Android, YourWall lưu tham chiếu thư mục và đường dẫn hiển thị, đồng thời nhận quyền đọc được Android duy trì. Ứng dụng quét tên tệp và loại ảnh/video khi cần hiển thị nội dung. Tệp trong thư mục được đọc trực tiếp, không bị sao chép, chỉnh sửa hoặc xóa. Khi bỏ liên kết, YourWall xóa tham chiếu đã lưu và trả lại quyền đọc.</p>
+          <h3>Thư viện và tùy chọn trong ứng dụng</h3>
+          <p>YourWall lưu các thông tin cần thiết để vận hành: tên và nội dung album, tham chiếu thư mục, lịch, vị trí phát/đổi hình, hình nền được chọn, thiết lập cắt và căn ảnh, cài đặt hiển thị, trạng thái tự động đổi hình và đổi hình theo vị trí. Dữ liệu được lưu cục bộ bằng Room database và Android DataStore.</p>
+          <h3>Chẩn đoán và cảm biến thiết bị</h3>
+          <p>Mục Chẩn đoán có thể hiển thị danh sách ngắn trong bộ nhớ ứng dụng gồm tên sự kiện của bộ máy hình nền và thời điểm xảy ra. Ứng dụng cũng ghi thông báo kỹ thuật vào nhật ký hệ thống Android (Logcat). Các thông tin này không tự động được gửi cho nhà phát triển. Nếu bạn tự sao chép và chia sẻ, hãy xem lại nội dung trước khi gửi. Dữ liệu cảm biến chuyển động có thể được xử lý cục bộ khi hiệu ứng parallax của hình nền động đang hoạt động; dữ liệu này không được dùng để lập hồ sơ hoặc gửi lên máy chủ YourWall.</p>
+        </section>
+
+        <section id="location-vi">
+          <h2>2. Thông tin vị trí</h2>
+          <p>Vị trí là tính năng tùy chọn. Tính năng chỉ được sử dụng khi bạn lưu địa điểm cho album/thư mục và bật “Đổi album/thư mục theo vị trí”. Tính năng có thể cần quyền vị trí gần đúng hoặc chính xác và, trên các phiên bản Android hỗ trợ, quyền vị trí nền “Cho phép mọi lúc”.</p>
+          <ul>
+            <li><strong>Vị trí đã lưu:</strong> vĩ độ và kinh độ bạn chọn trên bản đồ được lưu cục bộ để Android theo dõi các vùng đó.</li>
+            <li><strong>Vị trí hiện tại của thiết bị:</strong> khi tính năng đổi theo vị trí được bật và có ít nhất một địa điểm đang hoạt động, YourWall yêu cầu vị trí hiện tại hoặc vị trí gần nhất của thiết bị để xác định thiết bị đã vào hay rời vùng đã lưu. Việc kiểm tra có thể chạy nền và sau khi mở khóa thiết bị.</li>
+            <li><strong>Mục đích:</strong> kết quả được dùng để chuyển sang album/thư mục tương ứng hoặc áp dụng lựa chọn khi rời vùng. YourWall không tạo lịch sử hành trình và không dùng tính năng này cho quảng cáo.</li>
+          </ul>
+          <p>YourWall xử lý kết quả vị trí trong ứng dụng và không gửi thông tin này đến máy chủ do nhà phát triển YourWall vận hành. Tuy nhiên, ứng dụng sử dụng Fused Location Provider và Geofencing API của Google. Tọa độ, bán kính vùng đã lưu và các yêu cầu vị trí cần thiết cho những API này được xử lý bởi Google Play services theo điều khoản quyền riêng tư riêng của Google. Xem <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+          <p>Bạn có thể tắt đổi hình theo vị trí trong Cài đặt YourWall, xóa từng địa điểm đã lưu hoặc thu hồi quyền vị trí trong Cài đặt Android. Khi xóa địa điểm, YourWall sẽ ngừng theo dõi vùng đó.</p>
+        </section>
+
+        <section id="sharing-vi">
+          <h2>3. Chia sẻ dữ liệu và dịch vụ bên thứ ba</h2>
+          <p>YourWall không bán thông tin cá nhân. Ứng dụng không chia sẻ thư viện hoặc dữ liệu ứng dụng với nhà quảng cáo, mạng quảng cáo, đơn vị môi giới dữ liệu hay dịch vụ phân tích hành vi. Ứng dụng không có máy chủ riêng do nhà phát triển vận hành. Các dịch vụ bên thứ ba sau chỉ được sử dụng khi bạn dùng tính năng liên quan:</p>
+          <div class="provider">
+            <strong>OpenFreeMap — kiểu bản đồ và ô bản đồ</strong>
+            <p>Khi mở màn hình chọn vị trí, thành phần bản đồ MapLibre yêu cầu kiểu bản đồ và các ô bản đồ từ <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>. Yêu cầu bản đồ thông thường làm lộ thông tin kỹ thuật cho dịch vụ bản đồ, chẳng hạn địa chỉ IP, URL yêu cầu và các header. URL ô bản đồ có thể cho biết khu vực bản đồ đang hiển thị. OpenFreeMap công bố <a href="https://openfreemap.org/privacy/" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư riêng</a>, trong đó mô tả việc ghi nhật ký và lưu giữ dữ liệu. YourWall không gửi thư viện ảnh/video của bạn cho OpenFreeMap.</p>
+          </div>
+          <div class="provider">
+            <strong>Google Play services — vị trí và vùng địa lý</strong>
+            <p>YourWall sử dụng API vị trí của Google để lấy vị trí và đăng ký vùng địa lý đã lưu khi bạn bật đổi hình theo vị trí. Google Play services xử lý các yêu cầu và thông tin vị trí cần thiết để cung cấp API. Việc xử lý của Google tuân theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+          </div>
+          <div class="provider">
+            <strong>Google Play Billing — khoản ủng hộ một lần tùy chọn</strong>
+            <p>YourWall miễn phí và không có quảng cáo. Bạn có thể tự nguyện ủng hộ một lần qua Google Play. Đây là giao dịch mua tiêu dùng, không phải thuê bao và không mở khóa tính năng. Google Play xử lý giao dịch và thanh toán. YourWall không thu thập hoặc lưu thông tin thẻ/ngân hàng và không gửi thông tin mua hàng đến máy chủ YourWall. Việc Google xử lý thông tin thanh toán và tài khoản được mô tả trong <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+          </div>
+          <div class="provider">
+            <strong>Thành phần hệ thống Android</strong>
+            <p>Photo Picker và Storage Access Framework của Android cung cấp tệp hoặc quyền truy cập thư mục mà bạn chủ động chọn. Android quản lý các giao diện hệ thống và quyền này. YourWall chỉ truy cập nội dung đã chọn trong phạm vi quyền được cấp.</p>
+          </div>
+          <p>Ngoài các dịch vụ gắn với tính năng nêu trên, phiên bản ứng dụng hiện tại không tích hợp quảng cáo, phân tích hành vi, theo dõi của bên thứ ba hoặc dịch vụ tài khoản/đồng bộ đám mây của YourWall.</p>
+        </section>
+
+        <section id="retention-vi">
+          <h2>4. Lưu trữ, thời hạn lưu giữ và xóa dữ liệu</h2>
+          <p>YourWall lưu dữ liệu ứng dụng trong vùng riêng của ứng dụng trên thiết bị. Ứng dụng không vận hành máy chủ để lưu bản sao ảnh, video, album, tùy chọn hoặc vị trí đã lưu.</p>
+          <ul>
+            <li><strong>Ảnh/video đã nhập:</strong> bản sao riêng của ứng dụng được giữ khi còn thuộc thư viện. Xóa một mục khỏi thư viện YourWall sẽ xóa bản sao của ứng dụng. Các bản sao không còn được album nào tham chiếu cũng được dọn dẹp. Tệp gốc không bị xóa.</li>
+            <li><strong>Album và lịch:</strong> bạn có thể sửa hoặc xóa trong ứng dụng. Khi xóa album, nội dung vẫn còn trong thư viện nếu còn được giữ ở đó; các bản sao không còn được tham chiếu sẽ được dọn dẹp.</li>
+            <li><strong>Thư mục liên kết:</strong> dùng chức năng Bỏ liên kết để xóa tham chiếu thư mục đã lưu và trả lại quyền đọc của YourWall. Các tệp trong thư mục gốc không bị sửa hoặc xóa.</li>
+            <li><strong>Địa điểm đã lưu:</strong> xóa địa điểm khỏi album/thư mục hoặc tắt đổi hình theo vị trí. Bạn cũng có thể thu hồi quyền vị trí trong Cài đặt Android.</li>
+            <li><strong>Toàn bộ dữ liệu cục bộ:</strong> xóa dữ liệu lưu trữ của YourWall hoặc gỡ cài đặt ứng dụng sẽ xóa cơ sở dữ liệu, tùy chọn và bản sao ảnh/video trong vùng riêng của ứng dụng, theo cơ chế gỡ cài đặt thông thường của Android.</li>
+          </ul>
+          <p>YourWall không tạo tài khoản người dùng nên không có tài khoản hoặc hồ sơ đám mây YourWall để xóa. Manifest hiện tại của ứng dụng tắt Android Auto Backup. Các nhà cung cấp bên thứ ba lưu nhật ký dịch vụ hoặc giao dịch theo chính sách riêng của họ; xem các liên kết phía trên để biết thời hạn lưu giữ và cách yêu cầu xóa.</p>
+        </section>
+
+        <section id="security-vi">
+          <h2>5. Bảo mật</h2>
+          <p>YourWall lưu tệp thư viện, cơ sở dữ liệu và tùy chọn trong vùng lưu trữ riêng của ứng dụng Android; đồng thời sử dụng hệ thống phân quyền Android để truy cập ảnh, thư mục và vị trí mà bạn chọn. Ứng dụng không truyền thư viện ảnh/video đến máy chủ của nhà phát triển. Hãy bảo vệ thiết bị bằng khóa màn hình và các tính năng bảo mật sẵn có của Android. Không phương thức lưu trữ hoặc truyền tải nào an toàn tuyệt đối, đặc biệt trên thiết bị đã root, bị xâm nhập hoặc dùng chung.</p>
+        </section>
+
+        <section id="children-vi">
+          <h2>6. Quyền riêng tư của trẻ em</h2>
+          <p>YourWall không cung cấp tài khoản trẻ em và không cố ý thu thập thông tin cá nhân của trẻ em thông qua dịch vụ do nhà phát triển vận hành. Ứng dụng không có chức năng đăng ký tài khoản hoặc mạng xã hội. Nếu bạn lo ngại về thông tin do dịch vụ bên thứ ba xử lý, hãy liên hệ trực tiếp nhà cung cấp đó theo chính sách quyền riêng tư của họ.</p>
+        </section>
+
+        <section id="changes-vi">
+          <h2>7. Thay đổi chính sách</h2>
+          <p>Chính sách này có thể được cập nhật khi tính năng, quyền truy cập, thư viện phần mềm hoặc cách xử lý dữ liệu của YourWall thay đổi. Ngày “Cập nhật lần cuối” ở đầu trang thể hiện lần sửa đổi mới nhất. Các thay đổi quan trọng sẽ được cập nhật trên trang này trước hoặc khi phát hành phiên bản ứng dụng liên quan.</p>
+        </section>
+
+        <section id="contact-vi">
+          <h2>8. Liên hệ</h2>
+          <p><strong>Ứng dụng:</strong> YourWall (gói Android <code>app.yourwall</code>)<br>
+          <strong>Nhà phát triển:</strong> latuyenliet</p>
+          <p>Để hỏi về quyền riêng tư hoặc gửi yêu cầu, hãy sử dụng email liên hệ nhà phát triển hiển thị trên trang YourWall tại Google Play. Bạn cũng có thể gửi yêu cầu tại <a href="https://github.com/latuyenliet/yourwall-privacy/issues" target="_blank" rel="noopener noreferrer">repository YourWall Privacy</a>. Không đăng mật khẩu, thông tin thanh toán, lịch sử vị trí hoặc dữ liệu cá nhân nhạy cảm lên issue công khai.</p>
+          <p class="small">Vì YourWall lưu nội dung ứng dụng cục bộ và không tạo tài khoản người dùng, phần lớn dữ liệu ứng dụng có thể được xóa trực tiếp bằng các thao tác được mô tả trong mục “Lưu trữ, thời hạn lưu giữ và xóa dữ liệu”.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer wrap">
+    YourWall · Privacy Policy · <a href="https://github.com/latuyenliet/yourwall-privacy">Source repository</a>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll("[data-language]");
+      var en = document.getElementById("policy-en");
+      var vi = document.getElementById("policy-vi");
+      function selectLanguage(language) {
+        var isVietnamese = language === "vi";
+        en.hidden = isVietnamese;
+        vi.hidden = !isVietnamese;
+        document.documentElement.lang = isVietnamese ? "vi" : "en";
+        buttons.forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.language === language));
+        });
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          selectLanguage(button.dataset.language);
+        });
+      });
+    }());
+  </script>
+</body>
+</html>

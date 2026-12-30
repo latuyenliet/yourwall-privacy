@@ -159,15 +159,15 @@
     <div class="layout">
       <nav class="toc" aria-label="Contents">
         <div class="toc-title">On this page</div>
-        <a href="#overview">At a glance</a>
-        <a href="#information">Information handled</a>
-        <a href="#location">Location</a>
-        <a href="#sharing">Sharing & third parties</a>
-        <a href="#retention">Storage & deletion</a>
-        <a href="#security">Security</a>
-        <a href="#children">Children</a>
-        <a href="#changes">Policy changes</a>
-        <a href="#contact">Contact</a>
+        <a href="#overview" data-section-en="overview" data-section-vi="overview-vi" data-label-en="At a glance" data-label-vi="Tóm tắt">At a glance</a>
+        <a href="#information" data-section-en="information" data-section-vi="information-vi" data-label-en="Information handled" data-label-vi="Thông tin được xử lý">Information handled</a>
+        <a href="#location" data-section-en="location" data-section-vi="location-vi" data-label-en="Location" data-label-vi="Vị trí">Location</a>
+        <a href="#sharing" data-section-en="sharing" data-section-vi="sharing-vi" data-label-en="Sharing & third parties" data-label-vi="Chia sẻ và bên thứ ba">Sharing & third parties</a>
+        <a href="#retention" data-section-en="retention" data-section-vi="retention-vi" data-label-en="Storage & deletion" data-label-vi="Lưu trữ và xóa">Storage & deletion</a>
+        <a href="#security" data-section-en="security" data-section-vi="security-vi" data-label-en="Security" data-label-vi="Bảo mật">Security</a>
+        <a href="#children" data-section-en="children" data-section-vi="children-vi" data-label-en="Children" data-label-vi="Trẻ em">Children</a>
+        <a href="#changes" data-section-en="changes" data-section-vi="changes-vi" data-label-en="Policy changes" data-label-vi="Thay đổi chính sách">Policy changes</a>
+        <a href="#contact" data-section-en="contact" data-section-vi="contact-vi" data-label-en="Contact" data-label-vi="Liên hệ">Contact</a>
       </nav>
 
       <article class="content" id="policy-en" lang="en">
@@ -387,6 +387,13 @@
         document.documentElement.lang = isVietnamese ? "vi" : "en";
         buttons.forEach(function (button) {
           button.setAttribute("aria-pressed", String(button.dataset.language === language));
+        });
+        document.querySelector(".toc-title").textContent = isVietnamese ? "Trong trang này" : "On this page";
+        document.querySelectorAll(".toc a[data-section-en]").forEach(function (link) {
+          var section = isVietnamese ? link.dataset.sectionVi : link.dataset.sectionEn;
+          var label = isVietnamese ? link.dataset.labelVi : link.dataset.labelEn;
+          link.href = "#" + section;
+          link.textContent = label;
         });
         window.scrollTo({ top: 0, behavior: "smooth" });
       }

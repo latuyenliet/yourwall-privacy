@@ -29,3 +29,13 @@ The current policy describes:
 - No YourWall account, developer-operated backend, ads or analytics in the inspected source.
 
 The policy website URL must also be added to the app's Google Play store listing. Google Play requires a privacy-policy link or text to be accessible from inside the app as well; the current website publication does not add that in-app link automatically.
+
+## Deployment status
+
+GitHub Pages is configured to publish from `main` at the repository root (`/ (root)`). No custom GitHub Actions workflow is required for the branch-based publishing mode. GitHub may take a few minutes to build and publish the first version.
+
+After enabling Pages, verify the site in a private/incognito browser window:
+
+https://latuyenliet.github.io/yourwall-privacy/
+
+A successful deployment should show the privacy-policy page over HTTPS. Do not submit the URL to Google Play until it opens without a GitHub sign-in prompt or 404 response.
